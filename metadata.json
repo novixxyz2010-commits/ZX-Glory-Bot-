@@ -1,0 +1,6 @@
+{
+  "name": "ZX GLORY OB56",
+  "description": "Free Fire Guild Glory management terminal and authorized backend telemetry console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

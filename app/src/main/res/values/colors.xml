@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="terminal_bg">#FF06090F</color>
+    <color name="terminal_surface">#FF0D1524</color>
+    <color name="neon_cyan">#FF00F0FF</color>
+    <color name="emerald_online">#FF10B981</color>
+    <color name="amber_highlight">#FFFACC15</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

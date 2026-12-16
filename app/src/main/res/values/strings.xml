@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ZX GLORY OB56</string>
+    <string name="app_subtitle">GUILD GLORY TELEMETRY TERMINAL</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About</string>
+    <string name="action_send">SEND</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_clear">CLEAR</string>
+    <string name="label_guild_id">GUILD ID</string>
+    <string name="hint_guild_id">Enter 8–12 digit Guild ID</string>
+    <string name="label_country">REGION NODE</string>
+    <string name="country_bd">BD</string>
+    <string name="country_ind">IND</string>
+    <string name="label_bd_direct">BD DIRECT</string>
+    <string name="label_overlay">OVERLAY</string>
+    <string name="label_logs">TERMINAL LOGS</string>
+    <string name="label_recent_history">RECENT REQUESTS</string>
+</resources>
